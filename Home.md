@@ -1,6 +1,13 @@
 # NMap GUI
 ## Advanced Graphical User Interface for NMap
 
+### Available functionality:
+* Multiple command execution at the same time
+* Standard NMap output
+* XML as HTML report NMap output
+* Saving output as XML
+* Output minimizing, maximizing and deleting
+
 ### Concept:
 ![NMapGUI](https://preview.ibb.co/jDH3mQ/Capture.png)
 
