@@ -14,4 +14,5 @@
 ![NMapGUI](https://preview.ibb.co/jDH3mQ/Capture.png)
 
 ### Current status:
+[[images/NMapGUI.png]]
 ![NMapGUI](http://image.ibb.co/h5ENhv/nmapGui2.png)
