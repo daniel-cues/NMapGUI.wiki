@@ -1,4 +1,4 @@
-## Advanced Graphical User Interface for NMap
+## NMapGUI: Advanced Graphical User Interface for NMap
 
 ### Available functionality:
 * Multiple command execution at the same time.
