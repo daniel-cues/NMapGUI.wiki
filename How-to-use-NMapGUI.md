@@ -9,3 +9,23 @@ as it will let you close the console and still use the app.
 ## Local app
 
 The following window will appear:
+
+[[images/localappstart.png]]   [[images/localappstarted.png]]
+
+If nmap is not installed, the application won't let you start NMapGUI.  
+Otherwise, when Start NMapGUI is pressed, the server will start executing and you will be able to press "Go!" to open your browser and use the application
+
+## Web app
+
+Now you can start using NMapGUI!
+
+It works just as vanilla nmap does, but with a few twists: 
+* You can quickly check most of the options to work with nmap in the menu.
+* An XML file is always generated, it is your choice to save it or not, so no need to worry about losing a scan!
+* You can execute multiple scans at the same time.
+* You don't need to fight reading the console output when you have too much info, NMapGUI also generates an nmap report for you.
+
+_Graph option in the output menu is under development_
+
+[[images/NMapGUI.png]] 
+
