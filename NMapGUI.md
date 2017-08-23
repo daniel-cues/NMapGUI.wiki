@@ -1,4 +1,3 @@
-# NMap GUI
 ## Advanced Graphical User Interface for NMap
 
 ### Available functionality:
