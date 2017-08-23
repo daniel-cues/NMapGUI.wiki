@@ -1,3 +1,4 @@
+[[images/header.png]]
 ## NMapGUI: Advanced Graphical User Interface for NMap
 
 ### Available functionality:
