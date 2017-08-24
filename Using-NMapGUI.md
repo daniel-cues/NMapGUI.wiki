@@ -13,7 +13,7 @@ The following window will appear:
 [[images/localappstart.png]] 
 
 If nmap is not installed, the application won't let you start NMapGUI.  
-Otherwise, when **Start NMapGUI** is pressed, the server will start executing and you will be able to press "Go!" to open your browser and use the application. You can also click **Stop NMapGUI** to estop the web server
+Otherwise, when **Start NMapGUI** is pressed, the server will start executing and you will be able to press "Go!" to open your browser and use the application. You can also click **Stop NMapGUI** to stop the web server
 
 [[images/localappstarted.png]]
 
