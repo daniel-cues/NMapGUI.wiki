@@ -2,7 +2,7 @@
 
 For the moment, you will have to execute the jar file. If you have java properly configured in your Linux system, it should work just by double-clicking the jar file. Otherwise, you will have to launch it with your console. for that I recommend the following command: 
  
-`nohup java -jar nmapGUI-0.3.1-snapshot.jar $`   
+`nohup java -jar nmapGUI-0.3.1-SNAPSHOT.jar $`   
 
 as it will let you close the console and still use the app.
 
@@ -13,12 +13,13 @@ The following window will appear:
 [[images/localappstart.png]] 
 
 If nmap is not installed, the application won't let you start NMapGUI.  
-Otherwise, when **Start NMapGUI** is pressed, the server will start executing and you will be able to press "Go!" to open your browser and use the application. You can also click **Stop NMapGUI** to estop the web server
+Otherwise, when **Start NMapGUI** is pressed, the server will start executing and you will be able to press "Go!" to open your browser and use the application. You can also click **Stop NMapGUI** to stop the web server
 
 [[images/localappstarted.png]]
 
 ## Web app
 
+You can access the webapp by pointing your browser to localhost:8080/nmap
 Now you can start using NMapGUI!
 
 It works just as vanilla nmap does, but with a few twists: 
