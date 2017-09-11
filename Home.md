@@ -17,7 +17,7 @@
 | __Multiple parallel commands__ | :no_entry_sign: | :white_check_mark:|
 | __Option menu__ | :no_entry_sign: | :white_check_mark: |
 | __Automatic HTML report__ | :no_entry_sign: | :white_check_mark:|
-| __Pretty interface__ | :poop::no_entry_sign::poop: | :white_check_mark:|
+| __Pretty interface__ | :poop: | :white_check_mark:|
 | __Graph output__ | :white_check_mark: | :sparkles::white_check_mark::sparkles: |
 | __Unnecessary tabs and menus__ | :white_check_mark: | :no_entry_sign: |
 | __Installation method__ | Installer | Portable |
