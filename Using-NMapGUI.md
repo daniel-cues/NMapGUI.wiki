@@ -27,10 +27,9 @@ It works just as vanilla nmap does, but with a few twists:
 * An XML file is always generated, it is your choice to save it or not, so no need to worry about losing a scan!
 * You can execute multiple scans at the same time.
 * You don't need to fight reading the console output when you have too much info, NMapGUI also generates an nmap report for you.
+* Don't you hate those traceroute outputs? Me too! That's why I implemented a graph view to map the network faster than ever
 
 _Optionally, you can find the xml scan files in your temporal file directory (availability depending on your system's temp file policy)_  
-
-_Graph option in the output menu is under development_
 
 [[images/NMapGUI.png]] 
 
