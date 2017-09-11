@@ -6,6 +6,7 @@
 * Standard NMap output.
 * HTML report NMap output.
 * Saving output as XML.
+* Interactive traceroute graph output.
 * Output minimizing, maximizing and deleting.
 * Menu to find most of nmap options.
 * Start and stop the webapp at any moment.
