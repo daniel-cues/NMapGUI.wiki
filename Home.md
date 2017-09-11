@@ -11,9 +11,18 @@
 * Menu to find most of nmap options.
 * Start and stop the webapp at any moment.
 
-### Concept:
-![NMapGUI](https://preview.ibb.co/jDH3mQ/Capture.png)
+### Zenmap vs NMapGUI 
+| | Zenmap| NMapGUI |
+| ---: | :---: | :---: |
+| __Multiple parallel commands__ | :no_entry_sign: | :white_check_mark:|
+| __Option menu__ | :no_entry_sign: | :white_check_mark: |
+| __Automatic HTML report__ | :no_entry_sign: | :white_check_mark:|
+| __Pretty interface__ | :poop::no_entry_sign::poop: | :white_check_mark:|
+| __Graph output__ | :white_check_mark: | :sparkles::white_check_mark::sparkles: |
+| __Unnecessary tabs and menus__ | :white_check_mark: | :no_entry_sign: |
+| __Installation method__ | Installer | Portable |
 
 ### Current status:
 [[images/NMapGUI.png]]
 [[images/NMapGUIHTML.png]]
+[[images/NMapGUIGraph.png]]
